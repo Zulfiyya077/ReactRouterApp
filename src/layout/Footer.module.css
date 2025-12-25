@@ -1,0 +1,61 @@
+.footer {
+  background: linear-gradient(135deg, #6f42c1 0%, #5a32a3 100%);
+  padding: 2rem 0;
+  text-align: center;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url('https://images.unsplash.com/photo-1557683316-973673baf926?w=1920');
+  background-size: cover;
+  background-position: center;
+  opacity: 0.2;
+  z-index: 0;
+}
+
+.footer > * {
+  position: relative;
+  z-index: 1;
+}
+
+.socialIcons {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.icon {
+  font-size: 1.5rem;
+  text-decoration: none;
+  color: white;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.icon:hover {
+  transform: scale(1.2);
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+}
+
+.address {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 500;
+}
